@@ -3,7 +3,7 @@
 
 package:
   name: r-geojsonlint
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5fa55c1bea418ad4f6fa53f5ebae62bede3ed76370c2275adb1eea448da3dd50
 
 build:
-  number: 5
+  number: 6
   noarch: generic
   rpaths:
     - lib/R/lib/
